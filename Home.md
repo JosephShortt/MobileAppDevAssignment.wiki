@@ -7,6 +7,7 @@ The goal of this app is to provide users with extensive reach to plan and organi
 ## Requirements
 * Ionic 7 or above
 * node.js
+* capacitor/geolocation
 
 ## User Guide
 Main features:

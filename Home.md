@@ -16,7 +16,7 @@ Main features:
   * Main language spoken
   * Currency
   * Country Population
-  * View Location on google maps
+  * Get flights/directions to chosen countries capital by using capacitor/geolocation 
   * Current live weather conditions
   * Country Landmarks with quality images
 
@@ -33,10 +33,11 @@ Main features:
 The user can then search for holiday bundles with their provided info.
 
 ## Navigation
-The App's navigation is pretty intuitive and allows the user to fluidly travel between pages.
+The App's navigation is pretty intuitive and allows the user to fluidly traverse between pages.
 
 ## Api's
 Below is a list of the api's used in my app.
 1. https://restcountries.com
 2. https://unsplash.com
 3. https://www.visualcrossing.com/weather-data
+4. Google maps api - to fetch directions from user location to country destination(capital)
